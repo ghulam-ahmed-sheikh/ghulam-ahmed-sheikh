@@ -4,7 +4,9 @@ My name is Ghulam Ahmed Sheikh.
 You can call me Ghulam. I am currently pursuing MBA in Finance. I have work experience of close to four years in Oracle Financial Applications.
 My current goal is to become a successful financial analyst. Hence, looking out for roles in financial analysis domain.
 I have completed courses on InternShala Trainings and Udemy related to Financial Modelling, Financial Analysis and Financial Reporting.
+
 Short Term Goal: FMVA,FPAP Certifications
+
 Long Term Goal: CFA Certification.
 
 Have a Good Day!!
