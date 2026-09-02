@@ -1,6 +1,14 @@
 # 💫 About Me:
-I am working on financial Modelling and Analysis.<br>I am also currently pursuing MBA in finance <br>I am also eager to pursue my CFA journey
+Hi All,
+My name is Ghulam Ahmed Sheikh.
+You can call me Ghulam. I am currently pursuing MBA in Finance. I have work experience of close to four years in Oracle Financial Applications.
+My current goal is to become a successful financial analyst. Hence, looking out for roles in financial analysis domain.
+I have completed courses on InternShala Trainings and Udemy related to Financial Modelling, Financial Analysis and Financial Reporting.
+Short Term Goal: FMVA,FPAP Certifications
+Long Term Goal: CFA Certification.
 
+Have a Good Day!!
+#Be Patient # Always keep Skills up to Date
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/ghulam-ahmed-sheikh-0339a1192) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ghulamahmedmssheikh@gmail.com) 
